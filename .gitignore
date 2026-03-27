@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+# Environment & secrets
+.env
+.env.local
+.mcp.json
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db

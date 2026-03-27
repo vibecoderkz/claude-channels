@@ -1,0 +1,24 @@
+{
+  "name": "telegram-channel-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "telegram.ts",
+  "scripts": {
+    "start": "npx tsx telegram.ts"
+  },
+  "keywords": ["mcp", "telegram", "claude", "claude-code", "channel"],
+  "author": "Dias Zhumagaliyev",
+  "license": "MIT",
+  "description": "MCP server that connects Telegram as a channel to Claude Code",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/telegram-channel.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "zod": "^4.3.6"
+  }
+}

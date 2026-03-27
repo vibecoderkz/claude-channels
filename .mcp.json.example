@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "telegram": {
+      "command": "npx",
+      "args": ["tsx", "./telegram.ts"],
+      "env": {
+        "TELEGRAM_BOT_TOKEN": "your-bot-token-here",
+        "TELEGRAM_ALLOWED_USERS": "123456789"
+      }
+    }
+  }
+}
