@@ -12,7 +12,7 @@
   "description": "MCP server that connects Telegram as a channel to Claude Code",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/telegram-channel.git"
+    "url": "https://github.com/vibecoderkz/claude-channels.git"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.28.0",

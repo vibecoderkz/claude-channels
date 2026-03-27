@@ -20,8 +20,8 @@ An MCP (Model Context Protocol) server that connects Telegram to Claude Code as 
 1. **Clone the repo**
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/telegram-channel.git
-   cd telegram-channel
+   git clone https://github.com/vibecoderkz/claude-channels.git
+   cd claude-channels
    ```
 
 2. **Install dependencies**
